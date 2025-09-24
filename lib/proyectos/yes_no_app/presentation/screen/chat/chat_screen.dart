@@ -29,7 +29,7 @@ class ChatScreen extends StatelessWidget {
         centerTitle: false,
       ),
       body: _ChatView(),
-      backgroundColor: const Color.fromARGB(255, 46, 107, 48),
+      backgroundColor: const Color.fromARGB(255, 31, 71, 31),
     );
   }
 }
