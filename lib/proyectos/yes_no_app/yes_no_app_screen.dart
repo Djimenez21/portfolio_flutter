@@ -14,11 +14,8 @@ class YesNoAppScreen extends StatelessWidget {
       providers: [
         ChangeNotifierProvider(create: (_) => ChatProvider()),
       ],
-      child: MaterialApp(
-        debugShowCheckedModeBanner: false,
-        theme: AppTheme(selectedColor: 0).theme(),
-        home: const ChatScreen(),
-      ),
+      child: const ChatScreen(),
+      
       );
   }
 }

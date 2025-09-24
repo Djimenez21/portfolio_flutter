@@ -13,14 +13,19 @@ class ChatScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        leading: const Padding(
-          padding: EdgeInsets.all(4.0),
-          child: CircleAvatar(
-            backgroundImage: NetworkImage(
-                'https://www.stylist.co.uk/images/app/uploads/2022/06/01105352/jennifer-aniston-crop-1654077521-1390x1390.jpg?w=256&h=256&fit=max&auto=format%2Ccompress'),
+        title: Row(
+          children: [
+              const Padding(
+             padding: EdgeInsets.all(4.0),
+              child: CircleAvatar(
+              backgroundImage: NetworkImage(
+                'https://static.wikia.nocookie.net/lossimpson/images/8/89/Linguo.gif/revision/latest?cb=20120307002128&path-prefix=es'),
           ),
         ),
-        title: const Text('Mi amor ♥️'),
+          const Text('Linguo'),
+          ],
+        ),
+        
         centerTitle: false,
       ),
       body: _ChatView(),
