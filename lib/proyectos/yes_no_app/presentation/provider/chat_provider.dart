@@ -8,7 +8,7 @@ class ChatProvider extends ChangeNotifier {
   final getYesNoAnswer = GetYesNoAnswer();
 
   List<Message> messageList = [
-    Message(text: 'Hola Linguo!', fromWho: FromWho.me),
+    Message(text: 'Hola ChatBot!', fromWho: FromWho.me),
     
   ];
 

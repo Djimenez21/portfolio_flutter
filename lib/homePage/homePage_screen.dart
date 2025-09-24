@@ -11,19 +11,29 @@ class HomepageScreen extends StatelessWidget {
         title: const Text('Portafolio Flutter'),
         centerTitle: true,
       ),
-      body: Padding(
-        padding: const EdgeInsets.all(12.0),
-        child: GridView.count(crossAxisCount: 2,
-        mainAxisSpacing: 12,
-        crossAxisSpacing: 12,
-        children: [
-          _buildCard('ChatBot', const YesNoAppScreen(), context),
-          // _buildCard('Mini TikTok', const  TiktokPage() context),
-          // _buildCard('Herramientas de soporte', const PasantiasPage() context),
-          // _buildCard('Curriculum', const CVpage(), context),          
-        ],
+      
+      body: Container(
+        decoration: const BoxDecoration(
+          image: DecorationImage(
+            image: AssetImage('assets/images/background.jpg'),
+            fit: BoxFit.cover,
+            )
         ),
-        ),
+        child: Padding(
+          
+          padding: const EdgeInsets.all(12.0),
+          child: GridView.count(crossAxisCount: 2,
+          mainAxisSpacing: 12,
+          crossAxisSpacing: 12,
+          children: [
+            _buildCard('ChatBot', const YesNoAppScreen(), context),
+            // _buildCard('Mini TikTok', const  TiktokPage() context),
+            // _buildCard('Herramientas de soporte', const PasantiasPage() context),
+            // _buildCard('Curriculum', const CVpage(), context),          
+          ],
+          ),
+          ),
+      ),
     );
   }
   Widget _buildCard(String title, Widget page, BuildContext context){
@@ -36,18 +46,36 @@ class HomepageScreen extends StatelessWidget {
       },
     
     child: Card(
-      elevation: 4,
+      color: Colors.white,
+      elevation: 8,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(20),
       ),
-      child: Center(
-        child: Text(
-          title,
-          style: const TextStyle(
-            fontSize: 18,
-            fontWeight: FontWeight.bold,
+      child: Container(
+        decoration: BoxDecoration(
+          image: DecorationImage(
+            image: AssetImage('assets/images/fondo_chatbot.jpg'),
+            fit: BoxFit.scaleDown,
+            )
+        ),
+        child: Padding(
+          padding: const EdgeInsets.all(16.0),
+          
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.end,
+            mainAxisSize: MainAxisSize.min,
+            children: [             
+              Text(
+                "ChatBot",
+                style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.bold,
+                  color: const Color.fromRGBO(3, 77, 247, 100),
+                )
+              )
+            ]
+            
           ),
-          textAlign: TextAlign.center,
         ),
       ),
     ),

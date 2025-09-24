@@ -18,18 +18,17 @@ class ChatScreen extends StatelessWidget {
               const Padding(
              padding: EdgeInsets.all(4.0),
               child: CircleAvatar(
-              backgroundImage: NetworkImage(
-                'https://static.wikia.nocookie.net/lossimpson/images/8/89/Linguo.gif/revision/latest?cb=20120307002128&path-prefix=es'),
-          ),
+                backgroundImage: AssetImage('assets/images/fondo_chatbot.jpg'),       
+           ),
         ),
-          const Text('Linguo'),
+          const Text('ChatBot'),
           ],
         ),
         
         centerTitle: false,
       ),
       body: _ChatView(),
-      backgroundColor: const Color.fromARGB(255, 31, 71, 31),
+      backgroundColor: const Color.fromRGBO(3, 77, 247, 1),
     );
   }
 }
