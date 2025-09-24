@@ -13,7 +13,7 @@ class MyMessageBubble extends StatelessWidget {
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
 
-    return Column(
+    return Column(      
       crossAxisAlignment: CrossAxisAlignment.end,
       children: [
         Container(
