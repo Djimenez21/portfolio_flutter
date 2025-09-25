@@ -46,7 +46,7 @@ class HomepageScreen extends StatelessWidget {
       },
     
     child: Card(
-      color: Colors.white,
+      color: const Color.fromARGB(255, 255, 255, 255),
       elevation: 8,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(20),
@@ -54,7 +54,7 @@ class HomepageScreen extends StatelessWidget {
       child: Container(
         decoration: BoxDecoration(
           image: DecorationImage(
-            image: AssetImage('assets/images/fondo_chatbot.jpg'),
+            image: AssetImage('assets/images/fondo_chatbot_bg.png'),
             fit: BoxFit.scaleDown,
             )
         ),
@@ -70,7 +70,7 @@ class HomepageScreen extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 20,
                   fontWeight: FontWeight.bold,
-                  color: const Color.fromRGBO(3, 77, 247, 100),
+                  color: Colors.black,
                 )
               )
             ]
