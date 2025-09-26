@@ -7,18 +7,27 @@ class HomepageScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      extendBodyBehindAppBar: true,
       appBar: AppBar(
-        title: const Text('Portafolio Flutter'),
+        backgroundColor: Colors.transparent,
+        title: const Text('Portafolio Flutter', 
+        style: TextStyle(
+          fontSize: 35, 
+          fontWeight: FontWeight.bold, 
+          color: Color.fromARGB(203, 121, 121, 121)
+          )
+            ),
         centerTitle: true,
       ),
       
       body: Container(
         decoration: const BoxDecoration(
           image: DecorationImage(
-            image: AssetImage('assets/images/background.jpg'),
+            image: AssetImage('assets/images/background2.jpeg'),
             fit: BoxFit.cover,
             )
         ),
+        
         child: Padding(
           
           padding: const EdgeInsets.all(12.0),
@@ -46,7 +55,7 @@ class HomepageScreen extends StatelessWidget {
       },
     
     child: Card(
-      color: const Color.fromARGB(255, 255, 255, 255),
+      color: const Color.fromARGB(129, 4, 99, 176),
       elevation: 8,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(20),
@@ -70,7 +79,7 @@ class HomepageScreen extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 20,
                   fontWeight: FontWeight.bold,
-                  color: Colors.black,
+                  color: Colors.white,
                 )
               )
             ]

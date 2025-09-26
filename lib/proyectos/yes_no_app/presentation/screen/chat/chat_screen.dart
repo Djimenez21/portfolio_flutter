@@ -12,23 +12,33 @@ class ChatScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      extendBodyBehindAppBar: true,
       appBar: AppBar(
+        iconTheme: IconThemeData(color: Colors.white),
+        backgroundColor: Colors.transparent,
         title: Row(
           children: [
               const Padding(
              padding: EdgeInsets.all(4.0),
               child: CircleAvatar(
+                
                 backgroundImage: AssetImage('assets/images/fondo_chatbot.jpg'),       
            ),
         ),
-          const Text('ChatBot'),
+          const Text('ChatBot', style: TextStyle(color: Colors.white),),
           ],
         ),
         
         centerTitle: false,
       ),
-      body: _ChatView(),
+      body: Container(
+        decoration: BoxDecoration(
+          image: DecorationImage(image: AssetImage('assets/images/background2.jpeg'),
+          fit: BoxFit.cover)
+        ),
+        child: _ChatView()),
       backgroundColor: const Color.fromRGBO(3, 77, 247, 1),
+      
     );
   }
 }
