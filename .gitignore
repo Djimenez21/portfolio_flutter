@@ -33,6 +33,18 @@ migrate_working_dir/
 .pub/
 /build/
 
+# Flutter/Dart
+build/
+.dart_tool/
+
+# IDEs
+.idea/
+.vscode/
+
+# iOS (CocoaPods)
+ios/Pods/
+
+
 # Symbolication related
 app.*.symbols
 
